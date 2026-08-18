@@ -18,7 +18,7 @@ import { TrianguloEscaleno } from '../../models/figura-geometrica';
     IonCardTitle,
     IonCardSubtitle,
     IonCardContent,
-    IonImg, // <-- Agregamos IonImg aquí también
+    IonImg, 
     IonItem,
     IonLabel,
     IonInput,

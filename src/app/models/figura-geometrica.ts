@@ -6,7 +6,6 @@ export abstract class FiguraGeometrica {
     this.nombre = nombre;
   }
 
-  // Método abstracto que debe ser implementado por las clases hijas
   abstract calcularPerimetro(): number;
 }
 
@@ -19,7 +18,6 @@ export class Circulo extends FiguraGeometrica {
     this.radio = radio;
   }
 
-  // Perímetro del círculo = 2 * π * r
   override calcularPerimetro(): number {
     return 2 * Math.PI * this.radio;
   }
@@ -38,13 +36,12 @@ export class TrianguloEscaleno extends FiguraGeometrica {
     this.ladoC = ladoC;
   }
 
-  // Perímetro del triángulo escaleno = ladoA + ladoB + ladoC
   override calcularPerimetro(): number {
     return this.ladoA + this.ladoB + this.ladoC;
   }
 }
 
-// Clase para el Triángulo Equilátero (hereda de TrianguloEscaleno)
+// Clase para el Triángulo Equilátero 
 export class TrianguloEquilatero extends TrianguloEscaleno {
   constructor(ladoA: number) {
     // Al ser equilátero, los tres lados miden lo mismo
